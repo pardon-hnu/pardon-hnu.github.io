@@ -5,8 +5,11 @@ author_profile: true
 ---
 
 ## Services
-- Invited Reviewer, KDD 2027 AI4Sciences Track Augest
-- Invited Reviewer, KDD 2026 AI4Sciences Track February
+- Invited Reviewer, DSE
+- Program Committee, WSDM 2027
+- Invited Reviewer, KDD 2027 AI4Science Track February
+- Invited Reviewer, KDD 2027 AI4Science Track Augest
+- Invited Reviewer, KDD 2026 AI4Science Track February
 
 ## Reports
 > excluding paper presentations at conferences.

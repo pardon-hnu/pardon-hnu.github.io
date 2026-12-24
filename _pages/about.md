@@ -26,10 +26,13 @@ My research focuses on:
 
 ## News
 
+- I'm invited to serve as a reviewer for IJCAI 2027 (AI4Science Track)!
+- I'm invited to serve as a reviewer for DSE!
+- I'm invited to serve as a reviewer for KDD 2027 (AI4Science Track) cycle 2!
 - I'm invited to serve on Program Committee of WSDM 2027!
-- I'm invited to serve as a reviewer for KDD 2027 (AI4Science Track)!
+- I'm invited to serve as a reviewer for KDD 2027 (AI4Science Track) cycle 1!
 - Our Paper *"MDS-ViT: A Multi-Data Stream FPGA-Based Vision Transformer Accelerator"* has been accepted by Journal of Systems Architecture (JSA)!
-- I'm invited to serve as a reviewer for KDD 2026 (AI4Science Track)!
+- I'm invited to serve as a reviewer for KDD 2026 (AI4Science Track) cycle 2!
 - I give a talk titled *"Efficient Structural Clustering over Hypergraphs"* at the Data Science Parallel Forum of the First Doctoral/Postdoctoral Boyue Academic Forum of CUHK-Shenzhen and the 2025 Shenzhen Postdoctoral Academic Annual Conference!
 - Our paper *"Efficient Structural Clustering over Hypergraphs"* has been accepted by ICDE 2025!
 - Our paper *"Accelerating Maximum Biplex Search over Large Bipartite Graphs"* has been accepted by the VLDB Journal!
